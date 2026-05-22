@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="hero">
+        <nav>
+            <img src="IMG_5904.PNG" alt="Voyega Logo" class="logo">
+            <ul>
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="collections.html" class="nav-link active">Collections</a></li>
+                <li><a href="privacy.html" class="nav-link">Privacy</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="cart.html" class="nav-link cart-nav-link"><ion-icon name="cart-outline"></ion-icon> <span class="cart-badge" style="display:none;">0</span></a></li>
+            </ul>
+            <div class="nav-button">
+                <a href="profile.html" class="login-btn">Profile</a>
+                <a href="login.html" class="join-btn">Log in</a>
+                
+            </div>
+        </nav>
+
+        <div class="content" style="max-width: 100%;">
+            <h1 class="anim">Our<br>Collections</h1>
+            <p class="anim">Explore our curated collections just for you</p>
+            
+            <div class="collections-wrapper anim">
+              
+        <div class="products-section">
+            <div class="collections-grid">
+                    <div class="collection-card">
+                            <img src="pic.png" alt="Women's Casual Jacket" style="width:100%; max-width:150px; margin-bottom:15px; border-radius:10px;">
+                            <h3>Women's Casual Jacket</h3>
+                            <p>Premium quality cotton jacket for winter.</p>
+                            <div class="price">$9.99</div>
+                            <button class="btn" onclick="addToCart('p1', 'Womens Casual Jacket', 9.99, 'pic.png')">Add to Cart</button>
+                        </div>
+
+                    <div class="collection-card">
+                            <img src="dryer.jpg" alt="Hair Dryer" style="width:100%; max-width:150px; margin-bottom:15px; border-radius:10px;">
+                            <h3>Trendy Hair Dryer</h3>
+                            <p>Get salon-quality results at home with our all-new Leafless Hair Dryer.</p>
+                            <div class="price">$4.99</div>
+                            <button class="btn" onclick="addToCart('p2', 'Trendy Hair Dryer', 4.99, 'dryer.jpg')">Add to Cart</button>
+                        </div>
+                        
+                    <div class="collection-card">
+                            <img src="bag.jpg" alt="Vacuum Bag" style="width:100%; max-width:150px; margin-bottom:15px; border-radius:10px;">
+                            <h3>Vacuum Bag </h3>
+                            <p>Water-resistant large capacity backpack.</p>
+                            <div class="price">$2.49</div>
+                            <button class="btn" onclick="addToCart('p3', 'Vacuum Bag', 2.49, 'bag.jpg')">Add to Cart</button>
+                        </div>
+                        
+                    <div class="collection-card">
+                            <img src="hair.jpg" alt="Hair Styler" style="width:100%; max-width:150px; margin-bottom:15px; border-radius:10px;">
+                            <h3>Hair Styler</h3>
+                            <p>Advanced ceramic styling tools for women.</p>
+                            <div class="price">$7.99</div>
+                            <button class="btn" onclick="addToCart('p4', 'Pro Hair Styler', 7.99, 'hair.jpg')">Add to Cart</button>
+                        </div>
+                        
+                    <div class="collection-card">
+                            <img src="curl.jpg" alt="Hot Air Styler & Curler." style="width:100%; max-width:150px; margin-bottom:15px; border-radius:10px;">
+                            <h3>Hot Air Styler & Curler</h3>
+                            <p>This premium set features innovative styling attachments that dry, wave, curl, and smooth.</p>
+                            <div class="price">$4.99</div>
+                            <button class="btn" onclick="addToCart('p5', 'Hot Air Styler & Curler', 4.99, 'curl.jpg')">Add to Cart</button>
+                        </div>
+                        
+                    <div class="collection-card">
+                            <img src="cleaner.jpg" alt="Cordless Vacuum Cleaner." style="width:100%; max-width:150px; margin-bottom:15px; border-radius:10px;">
+                            <h3>Cordless Vacuum Cleaner</h3>
+                            <p>Powerful cleaning performance in a lightweight design.</p>
+                            <div class="price">$19.99</div>
+                            <button class="btn" onclick="addToCart('p6', 'Cordless Vacuum Cleaner', 19.99, 'cleaner.jpg')">Add to Cart</button>
+                        </div>
+                        
+                    <div class="collection-card">
+                            <img src="air.jpeg" alt="Smart Home Device" style="width:100%; max-width:150px; margin-bottom:15px; border-radius:10px;">
+                            <h3>Smart Temperature Fan</h3>
+                            <p>Intelligent home cooling solution.</p>
+                            <div class="price">$6.49</div>
+                            <button class="btn" onclick="addToCart('p7', 'Smart Temp Fan', 6.49, 'air.jpeg')">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+    <div class="video-section">
+            <div class="marketing-video-card">
+                <div class="video-title">
+                    <ion-icon name="videocam-outline"></ion-icon>
+                            🔥 NEW ARRIVAL!
+    </div>
+                        <div class="video-subtitle">
+                            Watch our latest product in action 👇
+                        </div>
+                        
+    <div class="video-container">
+            <div class="new-badge">✨NEW</div>
+                <video id="marketingVideo" poster="hair.jpg" controls>
+                        <source src="Video 2026-04-10 at 4.57.09 PM.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+    </div>
+                        
+    <div class="video-controls">
+            <button class="video-btn" onclick="playVideo()">
+                                <ion-icon name="play-outline"></ion-icon> Play
+                            </button>
+                            <button class="video-btn" onclick="pauseVideo()">
+                                <ion-icon name="pause-outline"></ion-icon> Pause
+                            </button>
+                            <button class="video-btn" onclick="replayVideo()">
+                                <ion-icon name="refresh-outline"></ion-icon> Replay
+                            </button>
+    </div>
+                        
+                        
+                        
+        </div>
+        </div>
+        </div>
+        </div>
+        
+        <img src="pic.png" alt="Shopping Feature" class="feature-img anim">
+    </div>
+    
+    <script src="script.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    
+    <script>
+        const video = document.getElementById('marketingVideo');
+     
+        function playVideo() {
+            if (video) {
+                video.play();
+            }
+        }
+        
+        function pauseVideo() {
+            if (video) {
+                video.pause();
+            }
+        }
+        
+        function replayVideo() {
+            if (video) {
+                video.currentTime = 0;
+                video.play();
+            }
+        }
+
+        function updateCartBadge() {
+            let cart = JSON.parse(localStorage.getItem('cart')) || [];
+            let badge = document.querySelector('.cart-badge');
+            if (badge) {
+                let totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+                badge.textContent = totalItems;
+                badge.style.display = totalItems > 0 ? 'inline-block' : 'none';
+            }
+        }
+
+        document.addEventListener("DOMContentLoaded", function() {
+            updateCartBadge();
+        });
+
+        function addToCart(id, name, price, image) {
+            let numericPrice = typeof price === 'number' ? price : parseFloat(price);
+            let cart = JSON.parse(localStorage.getItem('cart')) || [];
+            let existingItem = cart.find(item => item.id === id);
+            
+            if (existingItem) {
+                existingItem.quantity += 1;
+                showToastMessage(`${name} quantity increased!`, 'success');
+            } else {
+                cart.push({ 
+                    id: id, 
+                    name: name, 
+                    price: numericPrice, 
+                    image: image || 'pic.png', 
+                    quantity: 1 
+                });
+                showToastMessage(`${name} added to cart! 🛒`, 'success');
+            }
+            
+            localStorage.setItem('cart', JSON.stringify(cart));
+            updateCartBadge();
+            
+            window.dispatchEvent(new StorageEvent('storage', {
+                key: 'cart',
+                newValue: JSON.stringify(cart)
+            }));
+        }
+        
+        function showToastMessage(message, type = 'success') {
+            let container = document.getElementById('toast-container');
+            if (!container) {
+                container = document.createElement('div');
+                container.id = 'toast-container';
+                document.body.appendChild(container);
+            }
+            
+            const toast = document.createElement('div');
+            toast.className = `toast ${type}`;
+            let icon = type === 'success' ? 'checkmark-circle-outline' : 'information-circle-outline';
+            
+            toast.innerHTML = `
+                <div style="display:flex; align-items:center; gap:10px;">
+                    <ion-icon name="${icon}" style="font-size:24px;"></ion-icon>
+                    <span>${message}</span>
+                </div>
+            `;
+            
+            container.appendChild(toast);
+            
+            setTimeout(() => {
+                toast.classList.add('hiding');
+                setTimeout(() => toast.remove(), 300);
+            }, 3000);
+        }
+    </script>
+</body>
+</html>

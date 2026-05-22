@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User Profile - Voyega.lk</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="hero">
+        <nav>
+            <img src="IMG_5904.PNG" alt="Voyega Logo" class="logo">
+            <ul>
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="collections.html" class="nav-link">Collections</a></li>
+                <li><a href="privacy.html" class="nav-link">Privacy</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="cart.html" class="nav-link cart-nav-link"><ion-icon name="cart-outline"></ion-icon> <span class="cart-badge" style="display:none;">0</span></a></li>
+            </ul>
+            <div class="nav-button">
+                <a href="profile.html" class="login-btn">Profile</a>
+                <a href="login.html" class="join-btn">Log in</a>
+                
+            </div>
+        </nav>
+
+        <div class="profile-container anim">
+            <div class="profile-avatar">
+                <ion-icon name="person-circle-outline"></ion-icon>
+            </div>
+            <h1 class="profile-title">My Profile</h1>
+            
+            <div class="profile-detail">
+                <strong>Username:</strong> 
+                <span id="profileUsername">Loading...</span>
+            </div>
+            <div class="profile-detail">
+                <strong>Email Address:</strong> 
+                <span id="profileEmail">Loading...</span>
+            </div>
+            <div class="profile-detail">
+                <strong>Member Since:</strong> 
+                <span id="profileJoinDate">Loading...</span>
+            </div>
+
+            <div class="profile-actions">
+                <a href="dashboard.html" class="dashboard-btn">Back to Dashboard</a>
+                <a href="index.html" class="btn" style="width: auto; height: 45px; line-height: 45px;">Go to Shop</a>
+            </div>
+        </div>
+        
+        <img src="pic.png" alt="Shopping Feature" class="feature-img anim" style="opacity:0.3; z-index:1;">
+    </div>
+    
+    <script src="script.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const user = JSON.parse(localStorage.getItem('loggedInUser'));
+            if (user) {
+                document.getElementById('profileUsername').textContent = user.username;
+                document.getElementById('profileEmail').textContent = user.email;
+                document.getElementById('profileJoinDate').textContent = user.joinDate;
+            } else {
+                document.getElementById('profileUsername').textContent = 'GuestUser';
+                document.getElementById('profileEmail').textContent = 'guest@voyega.lk';
+                document.getElementById('profileJoinDate').textContent = new Date().toLocaleDateString();
+            }
+        });
+    </script>
+</body>
+</html>
